@@ -1,0 +1,6 @@
+@RedisEFCacheApi_HostAddress = http://localhost:5132
+
+GET {{RedisEFCacheApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
